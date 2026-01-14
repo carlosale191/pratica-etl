@@ -7,7 +7,6 @@
 - Api Gemini
 
 # Abordagem e Execução
-- Foram seguidas
 - Criado um csv com dados improvisados para a prática.
 - Feita a conexão com API do Gemini para ele gerar mensagens de marketing sobre investimento (news) para cada cliente listado.
 - Criado json incluindo a mensagem relacionada com cada objeto de cliente e feita a escrita das informações json em um arquivo.
